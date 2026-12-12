@@ -1,7 +1,7 @@
 {
   "users": {
     "1-11111": { "password": "Aru@2006", "pc_id": "abd2f12ef01f0324f6466017", "active": true },
-    "1-50890": { "password": "SET_PASS_02", "pc_id": "", "active": false },
+    "1-50890": { "password": "882679", "pc_id": "b0b30b1797e4de80c70fb606", "active": true },
     "1-50891": { "password": "SET_PASS_03", "pc_id": "", "active": false },
     "1-50892": { "password": "SET_PASS_04", "pc_id": "", "active": false },
     "1-50893": { "password": "SET_PASS_05", "pc_id": "", "active": false },
